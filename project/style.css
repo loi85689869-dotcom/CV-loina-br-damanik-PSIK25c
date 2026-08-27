@@ -1,0 +1,544 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body {
+    font-family: Arial, sans-serif;
+
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #ffe6f2,
+        #e6f4ff,
+        #fff5d6
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   BACKGROUND BUBBLES
+========================= */
+
+.bubble {
+    position: fixed;
+
+    border-radius: 50%;
+
+    opacity: 0.5;
+
+    animation: float 6s infinite ease-in-out;
+
+    z-index: -1;
+}
+
+
+.bubble1 {
+    width: 150px;
+    height: 150px;
+
+    background: #ffb6d9;
+
+    top: 10%;
+    left: 10%;
+}
+
+
+.bubble2 {
+    width: 200px;
+    height: 200px;
+
+    background: #b8dcff;
+
+    bottom: 5%;
+    right: 8%;
+
+    animation-delay: 2s;
+}
+
+
+.bubble3 {
+    width: 90px;
+    height: 90px;
+
+    background: #ffd59e;
+
+    top: 15%;
+    right: 20%;
+
+    animation-delay: 1s;
+}
+
+
+.bubble4 {
+    width: 120px;
+    height: 120px;
+
+    background: #c9f7d3;
+
+    bottom: 15%;
+    left: 15%;
+
+    animation-delay: 3s;
+}
+
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-30px);
+    }
+
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.card {
+
+    width: 90%;
+    max-width: 600px;
+
+    padding: 60px 40px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.75);
+
+    backdrop-filter: blur(15px);
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.15);
+
+    animation: appear 0.6s ease;
+
+}
+
+
+@keyframes appear {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================
+   EMOJI
+========================= */
+
+.emoji {
+
+    font-size: 70px;
+
+    margin-bottom: 20px;
+
+    animation: wave 2s infinite;
+
+}
+
+
+@keyframes wave {
+
+    0%,
+    100% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(15deg);
+    }
+
+}
+
+
+/* =========================
+   TEXT
+========================= */
+
+h1 {
+
+    font-size: 42px;
+
+    color: #333;
+
+    margin-bottom: 15px;
+
+}
+
+
+.card p {
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    color: #666;
+
+}
+
+
+/* =========================
+   BUTTON AREA
+========================= */
+
+.buttons {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 100px;
+
+    margin-top: 35px;
+
+}
+
+
+/* =========================
+   BUTTON UMUM
+========================= */
+
+button {
+
+    border: none;
+
+    padding: 15px 28px;
+
+    border-radius: 15px;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+
+}
+
+
+/* =========================
+   BUTTON AYUK
+========================= */
+
+#yesBtn,
+#startBtn {
+
+    background: #ff75ad;
+
+    color: white;
+
+    box-shadow:
+        0 8px 20px rgba(255, 117, 173, 0.4);
+
+}
+
+
+#yesBtn {
+
+    position: absolute;
+
+    left: 25%;
+
+    top: 30%;
+
+}
+
+
+#yesBtn:hover,
+#startBtn:hover {
+
+    transform: scale(1.08);
+
+    background: #ff4f96;
+
+}
+
+
+/* =========================
+   BUTTON GA MAU
+========================= */
+
+#no-button {
+
+    position: fixed;
+
+    left: 0;
+
+    top: 0;
+
+    padding: 14px 22px;
+
+    border-radius: 16px;
+
+    color: #786d78;
+
+    background:
+        rgba(255, 255, 255, 0.75);
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.9);
+
+    box-shadow:
+        0 8px 25px
+        rgba(120, 90, 130, 0.1);
+
+    backdrop-filter:
+        blur(10px);
+
+    transition:
+        box-shadow 0.2s ease;
+
+    z-index: 20;
+
+}
+
+
+/* =========================
+   HIDDEN
+========================= */
+
+.hidden {
+
+    display: none;
+
+}
+
+
+/* =========================
+   CV PAGE
+========================= */
+
+.cv-page {
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    padding: 60px 10%;
+
+    animation: appear 0.7s ease;
+
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+
+    background: rgba(255, 255, 255, 0.75);
+
+    backdrop-filter: blur(15px);
+
+    padding: 40px;
+
+    border-radius: 30px;
+
+    margin-bottom: 40px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.1);
+
+}
+
+
+.profile {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+
+}
+
+
+.avatar {
+
+    min-width: 120px;
+    height: 120px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    font-size: 65px;
+
+    background: #ffe2ef;
+
+    border-radius: 50%;
+
+}
+
+
+.tagline {
+
+    color: #ff4f96;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+
+}
+
+
+/* =========================
+   MENU
+========================= */
+
+.menu {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 25px;
+
+}
+
+
+.menu-card {
+
+    background: rgba(255, 255, 255, 0.75);
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.08);
+
+}
+
+
+.menu-card:hover {
+
+    transform:
+        translateY(-10px)
+        rotate(1deg);
+
+}
+
+
+.icon {
+
+    font-size: 50px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.menu-card h2 {
+
+    margin-bottom: 10px;
+
+    color: #333;
+
+}
+
+
+.menu-card p {
+
+    color: #777;
+
+    line-height: 1.5;
+
+}
+
+
+/* =========================
+   RESPONSIVE HP
+========================= */
+
+@media (max-width: 600px) {
+
+    .card {
+
+        padding: 45px 20px;
+
+    }
+
+
+    h1 {
+
+        font-size: 30px;
+
+    }
+
+
+    .profile {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+
+    .cv-page {
+
+        padding: 30px 20px;
+
+    }
+
+
+    #yesBtn {
+
+        left: 10%;
+
+    }
+
+
+    #noBtn {
+
+        left: 55%;
+
+    }
+
+}
